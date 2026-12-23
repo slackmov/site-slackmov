@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://treenetslackmovbrasil.com.br/sitemap.xml
